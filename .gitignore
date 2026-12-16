@@ -1,0 +1,31 @@
+# Configuración y datos privados
+.env
+.env.*
+!.env.example
+.venv/
+.pgdata/
+node_modules/
+dist/
+__pycache__/
+*.py[cod]
+*.log
+*.bak
+ACCESO-LOCAL.txt
+
+# Documentación personal y capturas locales
+*.docx
+*.pdf
+~$*
+evidencias/*
+!evidencias/pruebas.txt
+
+# Recursos de terceros y arte generado localmente
+frontend/public/art/*
+!frontend/public/art/sources.json
+
+# Herramientas locales de elaboración de evidencias
+/*.py
+!/verificar.py
+/*.ps1
+/lore-source.html
+/home-images.json

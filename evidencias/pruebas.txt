@@ -1,0 +1,25 @@
+Acceso sin sesión: HTTP 401
+Credencial inválida: HTTP 401
+Sesión válida: HTTP 200
+Petición sin CSRF: HTTP 403
+Crear facción: HTTP 201
+Crear categoría: HTTP 201
+Crear miniatura: HTTP 201
+Consultar miniatura: HTTP 200
+Actualizar miniatura: HTTP 200
+Rechazar stock negativo: HTTP 400
+Crear cliente: HTTP 201
+Crear pedido: HTTP 201
+Consultar stock reservado: HTTP 200
+Rechazar pedido sin stock: HTTP 400
+Cancelar pedido: HTTP 200
+Stock restituido: HTTP 200
+Bloquear cancelación duplicada: HTTP 409
+Rechazar exceso de puntos: HTTP 400
+Crear escuadrón: HTTP 201
+Eliminar escuadrón: HTTP 200
+Crear categoría temporal: HTTP 201
+Eliminar categoría: HTTP 200
+Crear miniatura temporal: HTTP 201
+Eliminar miniatura: HTTP 200
+Proteger relaciones: HTTP 409
